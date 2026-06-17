@@ -1,0 +1,188 @@
+.hero {
+    text-align: center;
+}
+
+.faq-section {
+    text-align: center;
+}
+
+.faq-item {
+    display: flex;
+    text-align: justify;
+    margin: 80px 100px;
+    gap: 40px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+  background: linear-gradient(
+    to bottom,
+    #17345d 0%,
+    #17345d 50%,
+    #ffffff 50%,
+    #ffffff 100%
+  );
+}
+
+.pricing-page {
+  min-height: 100vh;
+}
+
+.hero {
+  color: white;
+  text-align: center;
+  padding: 50px 20px 120px;
+}
+
+.hero h1 {
+  margin: 0 0 12px;
+  font-size: 36px;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.pricing-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: -70px;
+  padding: 0 20px;
+  gap: 20px;
+}
+
+.pricing-card {
+  width: 340px;
+  background: white;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.pricing-card:hover,
+.pricing-card.active {
+  transform: scale(1.05);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.35);
+}
+
+.card-header {
+  background: #3d4454;
+  color: white;
+  padding: 24px 28px;
+}
+
+.card-header h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.card-body {
+  padding: 45px 38px 40px;
+  text-align: center;
+}
+
+.price {
+  margin-bottom: 45px;
+  color: #111;
+}
+
+.currency {
+  font-size: 28px;
+  color: #777;
+  vertical-align: top;
+  position: relative;
+  top: 12px;
+}
+
+.amount {
+  font-size: 90px;
+  font-weight: 300;
+  line-height: 1;
+}
+
+.month {
+  font-size: 24px;
+  color: #aaa;
+}
+
+.card-body hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin-bottom: 40px;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 45px;
+  text-align: left;
+  font-size: 22px;
+  line-height: 1.5;
+  color: #555;
+}
+
+.features strong {
+  color: #333;
+}
+
+button {
+  border: none;
+  background: #12a8e8;
+  color: white;
+  padding: 14px 45px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+button:hover {
+  background: #0795d1;
+}
+
+.faq-section {
+  padding: 70px 20px;
+  margin: 0 auto;
+}
+
+.faq-section h1 {
+  text-align: center;
+}
+
+.faq-item {
+  display: flex;
+  gap: 40px;
+}
+
+.faq-item > div {
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .faq-item {
+    flex-direction: column;
+  }
+
+  .pricing-card {
+    width: 100%;
+    max-width: 340px;
+  }
+
+  .amount {
+    font-size: 76px;
+  }
+
+  .features {
+    font-size: 20px;
+  }
+}
